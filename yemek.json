@@ -1,21 +1,21 @@
 {
-  "updatedAt": "2026-11-30T14:50:17.458Z",
-  "weekTitle": "Kasım 2026 - 5. Hafta",
+  "updatedAt": "2026-11-30T21:34:54.349Z",
+  "weekTitle": "Aralık 2026 - 5. Hafta",
   "days": {
-    "2026-11-02": {
-      "dayName": "Pazartesi",
+    "2026-12-01": {
+      "dayName": "Salı",
       "items": [
         {
           "name": "YAYLA ÇORBASI",
           "calories": "98 kal"
         },
         {
-          "name": "ETLİ NOHUT",
-          "calories": "317 kal"
+          "name": "KURU FASULYE",
+          "calories": "146 kal"
         },
         {
-          "name": "MEYHANE PİLAVI",
-          "calories": "237 kal"
+          "name": "BULGUR PİLAVI",
+          "calories": "230 kal"
         },
         {
           "name": "KARIŞIK TURŞU",
@@ -26,51 +26,25 @@
           "calories": "128 kal"
         }
       ],
-      "totalCalories": 839
+      "totalCalories": 661
     },
-    "2026-11-03": {
-      "dayName": "Salı",
+    "2026-12-02": {
+      "dayName": "Çarşamba",
       "items": [
         {
           "name": "MERCİMEK ÇORBASI",
           "calories": "85 kal"
         },
         {
-          "name": "KIYMALI ALİ NAZİK",
-          "calories": "389 kal"
-        },
-        {
-          "name": "PATATESLİ BÖREK",
-          "calories": "380 kal"
-        },
-        {
-          "name": "ELMA",
-          "calories": "120 kal"
-        },
-        {
-          "name": "ROLL EKMEK",
-          "calories": "128 kal"
-        }
-      ],
-      "totalCalories": 1102
-    },
-    "2026-11-04": {
-      "dayName": "Çarşamba",
-      "items": [
-        {
-          "name": "TARHANA ÇORBASI",
-          "calories": "150 kal"
-        },
-        {
           "name": "TAVUK DÖNER",
           "calories": "414 kal"
         },
         {
-          "name": "PİRİNÇ PİLAVI",
+          "name": "ŞEHRİYELİ PİRİNÇ PİLAVI",
           "calories": "283 kal"
         },
         {
-          "name": "MEVSİM SALATA/AYRAN",
+          "name": "SALATA /AYRAN",
           "calories": "125 kal"
         },
         {
@@ -78,117 +52,39 @@
           "calories": "128 kal"
         }
       ],
-      "totalCalories": 1100
+      "totalCalories": 1035
     },
-    "2026-11-05": {
+    "2026-12-03": {
       "dayName": "Perşembe",
       "items": [
         {
-          "name": "DOMATES ÇORBASI",
-          "calories": "68 kal"
+          "name": "EZOGELİN ÇORBASI",
+          "calories": "136 kal"
         },
         {
-          "name": "YEŞİL FASULYE/KARNIYARIK",
-          "calories": "143/191 kal"
+          "name": "KABAK YEMEĞİ/NUGGET",
+          "calories": "110/285 kal"
         },
         {
           "name": "SOSLU MAKARNA",
           "calories": "230 kal"
         },
         {
-          "name": "CACIK",
-          "calories": "62 kal"
+          "name": "HAVUÇ TARATOR",
+          "calories": "200 kal"
         },
         {
           "name": "ROLL EKMEK",
           "calories": "128 kal"
         }
       ],
-      "totalCalories": 631
+      "totalCalories": 804
     },
-    "2026-11-06": {
+    "2026-12-04": {
       "dayName": "Cuma",
       "items": [
         {
-          "name": "MANTAR ÇORBASI",
-          "calories": "132 kal"
-        },
-        {
-          "name": "ÇİFTLİK KEBABI",
-          "calories": "215 kal"
-        },
-        {
-          "name": "BULGUR PİLAVI",
-          "calories": "286 kal"
-        },
-        {
-          "name": "KABAK TATLISI",
-          "calories": "120 kal"
-        },
-        {
-          "name": "ROLL EKMEK",
-          "calories": "128 kal"
-        }
-      ],
-      "totalCalories": 881
-    },
-    "2026-11-09": {
-      "dayName": "Pazartesi",
-      "items": [
-        {
-          "name": "YARMALI YOĞURT ÇORBASI",
-          "calories": "150 kal"
-        },
-        {
-          "name": "KURU FASULYE",
-          "calories": "146 kal"
-        },
-        {
-          "name": "ŞEHRİYELİ PİRİNÇ PİLAVI",
-          "calories": "283 kal"
-        },
-        {
-          "name": "KARIŞIK TURŞU",
-          "calories": "54 kal"
-        },
-        {
-          "name": "ROLL EKMEK",
-          "calories": "128 kal"
-        }
-      ],
-      "totalCalories": 761
-    },
-    "2026-11-10": {
-      "dayName": "Salı",
-      "items": [
-        {
           "name": "TARHANA ÇORBASI",
-          "calories": "150 kal"
-        },
-        {
-          "name": "PATLICAN MUSAKKA/ T. ŞİNİTZEL",
-          "calories": "131/285 kal"
-        },
-        {
-          "name": "PEYNİRLİ MAKARNA",
-          "calories": "286 kal"
-        },
-        {
-          "name": "YOĞURTLU MOR LAHANA SALATASI",
-          "calories": "250 kal"
-        },
-        {
-          "name": "ROLL EKMEK",
-          "calories": "128 kal"
-        }
-      ],
-      "totalCalories": 945
-    },
-    "2026-11-11": {
-      "dayName": "Çarşamba",
-      "items": [
-        {
-          "name": "MERCİMEK ÇORBASI",
           "calories": "150 kal"
         },
         {
@@ -210,19 +106,123 @@
       ],
       "totalCalories": 981
     },
-    "2026-11-12": {
-      "dayName": "Perşembe",
+    "2026-12-07": {
+      "dayName": "Pazartesi",
+      "items": [
+        {
+          "name": "TOYGA ÇORBASI",
+          "calories": "112 kal"
+        },
+        {
+          "name": "NOHUT",
+          "calories": "317 kal"
+        },
+        {
+          "name": "PİRİNÇ PİLAVI",
+          "calories": "283 kal"
+        },
+        {
+          "name": "KARIŞIK TURŞU",
+          "calories": "59 kal"
+        },
+        {
+          "name": "ROLL EKMEK",
+          "calories": "128 kal"
+        }
+      ],
+      "totalCalories": 899
+    },
+    "2026-12-08": {
+      "dayName": "Salı",
+      "items": [
+        {
+          "name": "SEBZE ÇORBASI",
+          "calories": "115 kal"
+        },
+        {
+          "name": "FIRINDA KÖFTE PATATES",
+          "calories": "337 kal"
+        },
+        {
+          "name": "YOĞURTLU MAKARNA",
+          "calories": "230 kal"
+        },
+        {
+          "name": "CEVİZLİ MAKARNA",
+          "calories": "120 kal"
+        },
+        {
+          "name": "ROLL EKMEK",
+          "calories": "128 kal"
+        }
+      ],
+      "totalCalories": 930
+    },
+    "2026-12-09": {
+      "dayName": "Çarşamba",
       "items": [
         {
           "name": "DOMATES ÇORBASI",
           "calories": "68 kal"
         },
         {
-          "name": "BİBER DOLMASI",
-          "calories": "262 kal"
+          "name": "PİZZA+ KET MAY",
+          "calories": "280 kal"
         },
         {
-          "name": "PEYNİRLİ BÖREK",
+          "name": "PATATES KIZARTMASI",
+          "calories": "235 kal"
+        },
+        {
+          "name": "AYRAN / MEYVE SUYU",
+          "calories": "90/80 kal"
+        },
+        {
+          "name": "ROLL EKMEK",
+          "calories": "128 kal"
+        }
+      ],
+      "totalCalories": 801
+    },
+    "2026-12-10": {
+      "dayName": "Perşembe",
+      "items": [
+        {
+          "name": "MERCİMEK ÇORBASI",
+          "calories": "85 kal"
+        },
+        {
+          "name": "TAVUK BAGET",
+          "calories": "350 kal"
+        },
+        {
+          "name": "SOSLU SPAGETTİ",
+          "calories": "230 kal"
+        },
+        {
+          "name": "ELMA",
+          "calories": "120 kal"
+        },
+        {
+          "name": "ROLL EKMEK",
+          "calories": "128 kal"
+        }
+      ],
+      "totalCalories": 913
+    },
+    "2026-12-11": {
+      "dayName": "Cuma",
+      "items": [
+        {
+          "name": "TARHANA ÇORBASI",
+          "calories": "150 kal"
+        },
+        {
+          "name": "ISPANAK /DOLMA",
+          "calories": "133/262 kal"
+        },
+        {
+          "name": "PATATESLİ BÖREK",
           "calories": "380 kal"
         },
         {
@@ -234,74 +234,22 @@
           "calories": "128 kal"
         }
       ],
-      "totalCalories": 1041
+      "totalCalories": 994
     },
-    "2026-11-13": {
-      "dayName": "Cuma",
-      "items": [
-        {
-          "name": "SEBZE ÇORBASI",
-          "calories": "115 kal"
-        },
-        {
-          "name": "FIRIN TAVUK KANAT",
-          "calories": "306 kal"
-        },
-        {
-          "name": "ELMA DİLİM PATATES",
-          "calories": "235 kal"
-        },
-        {
-          "name": "TULUMBA",
-          "calories": "120 kal"
-        },
-        {
-          "name": "ROLL EKMEK",
-          "calories": "128 kal"
-        }
-      ],
-      "totalCalories": 904
-    },
-    "2026-11-16": {
+    "2026-12-14": {
       "dayName": "Pazartesi",
       "items": [
         {
-          "name": "MERCİMEK ÇORBASI",
-          "calories": "85 kal"
+          "name": "MANTAR ÇORBASI",
+          "calories": "132 kal"
         },
         {
-          "name": "TAVUK DÖNER",
-          "calories": "414 kal"
+          "name": "KIYMALI ALİ NAZİK",
+          "calories": "389 kal"
         },
         {
           "name": "PİRİNÇ PİLAVI",
           "calories": "283 kal"
-        },
-        {
-          "name": "MEVSİM SALATA/AYRAN",
-          "calories": "125 kal"
-        },
-        {
-          "name": "ROLL EKMEK",
-          "calories": "128 kal"
-        }
-      ],
-      "totalCalories": 1035
-    },
-    "2026-11-17": {
-      "dayName": "Salı",
-      "items": [
-        {
-          "name": "TOYGA ÇORBA",
-          "calories": "112 kal"
-        },
-        {
-          "name": "FIRIN KÖFTE PATATES",
-          "calories": "337 kal"
-        },
-        {
-          "name": "SEBZELİ MAKARNA",
-          "calories": "230 kal"
         },
         {
           "name": "MANDALİNA",
@@ -312,113 +260,9 @@
           "calories": "128 kal"
         }
       ],
-      "totalCalories": 927
+      "totalCalories": 1052
     },
-    "2026-11-18": {
-      "dayName": "Çarşamba",
-      "items": [
-        {
-          "name": "DOMATES ÇORBASI",
-          "calories": "68 kal"
-        },
-        {
-          "name": "BALIK+ROKA,LİMON",
-          "calories": "250 kal"
-        },
-        {
-          "name": "ELMA DİLİM PATATES",
-          "calories": "235 kal"
-        },
-        {
-          "name": "UN HELVASI",
-          "calories": "120 kal"
-        },
-        {
-          "name": "ROLL EKMEK",
-          "calories": "128 kal"
-        }
-      ],
-      "totalCalories": 801
-    },
-    "2026-11-19": {
-      "dayName": "Perşembe",
-      "items": [
-        {
-          "name": "EZOGELİN ÇORBASI",
-          "calories": "136 kal"
-        },
-        {
-          "name": "ORMAN KEBABI",
-          "calories": "215 kal"
-        },
-        {
-          "name": "MEYHANE PİLAVI",
-          "calories": "237 kal"
-        },
-        {
-          "name": "CACIK",
-          "calories": "62 kal"
-        },
-        {
-          "name": "ROLL EKMEK",
-          "calories": "128 kal"
-        }
-      ],
-      "totalCalories": 778
-    },
-    "2026-11-20": {
-      "dayName": "Cuma",
-      "items": [
-        {
-          "name": "TARHANA ÇORBASI",
-          "calories": "150 kal"
-        },
-        {
-          "name": "ET DÖNER",
-          "calories": "414 kal"
-        },
-        {
-          "name": "PİRİNÇ PİLAVI",
-          "calories": "283 kal"
-        },
-        {
-          "name": "MEVSİM SALATA/AYRAN",
-          "calories": "125 kal"
-        },
-        {
-          "name": "ROLL EKMEK",
-          "calories": "128 kal"
-        }
-      ],
-      "totalCalories": 1100
-    },
-    "2026-11-23": {
-      "dayName": "Pazartesi",
-      "items": [
-        {
-          "name": "YARMALI YOĞURT ÇORBASI",
-          "calories": "150 kal"
-        },
-        {
-          "name": "NOHUT",
-          "calories": "317 kal"
-        },
-        {
-          "name": "PİRİNÇ PİLAVI",
-          "calories": "283 kal"
-        },
-        {
-          "name": "KORNİŞON TURŞU",
-          "calories": "59 kal"
-        },
-        {
-          "name": "ROLL EKMEK",
-          "calories": "128 kal"
-        }
-      ],
-      "totalCalories": 937
-    },
-    "2026-11-24": {
+    "2026-12-15": {
       "dayName": "Salı",
       "items": [
         {
@@ -426,11 +270,63 @@
           "calories": "68 kal"
         },
         {
+          "name": "BALIK +LİMON",
+          "calories": "250 kal"
+        },
+        {
+          "name": "PARMAK PATATES",
+          "calories": "235 kal"
+        },
+        {
+          "name": "PORTAKALLI ROKA SALATASI",
+          "calories": "70 kal"
+        },
+        {
+          "name": "ROLL EKMEK",
+          "calories": "128 kal"
+        }
+      ],
+      "totalCalories": 751
+    },
+    "2026-12-16": {
+      "dayName": "Çarşamba",
+      "items": [
+        {
+          "name": "TAVUK ÇORBASI",
+          "calories": "120 kal"
+        },
+        {
+          "name": "ÇİFLİK KEBABI",
+          "calories": "215 kal"
+        },
+        {
+          "name": "MEYHANE PİLAVI",
+          "calories": "237 kal"
+        },
+        {
+          "name": "ÜZÜM HOŞAFI",
+          "calories": "120 kal"
+        },
+        {
+          "name": "ROLL EKMEK",
+          "calories": "128 kal"
+        }
+      ],
+      "totalCalories": 820
+    },
+    "2026-12-17": {
+      "dayName": "Perşembe",
+      "items": [
+        {
+          "name": "EZOGELİN ÇORBASI",
+          "calories": "136 kal"
+        },
+        {
           "name": "HAMBURGER",
           "calories": "281 kal"
         },
         {
-          "name": "PATATES KIZARTMASI+KET MAY",
+          "name": "PATATES KIZARTMASI",
           "calories": "235 kal"
         },
         {
@@ -442,48 +338,230 @@
           "calories": "128 kal"
         }
       ],
-      "totalCalories": 792
+      "totalCalories": 860
     },
-    "2026-11-25": {
-      "dayName": "Çarşamba",
+    "2026-12-18": {
+      "dayName": "Cuma",
       "items": [
         {
-          "name": "EZOGELİN ÇORBASI",
-          "calories": "136 kal"
+          "name": "TARHANA ÇORBASI",
+          "calories": "150 kal"
         },
         {
-          "name": "SEBZELİ TAVUK SOTE",
-          "calories": "415 kal"
+          "name": "ETLİ PATATES OTURMA",
+          "calories": "471 kal"
         },
         {
-          "name": "KÖRİLİ MAKARNA",
-          "calories": "283 kal"
+          "name": "BULGUR PİLAVI",
+          "calories": "230 kal"
         },
         {
-          "name": "HAVUÇ TARATOR",
-          "calories": "200 kal"
+          "name": "CACIK",
+          "calories": "62 kal"
         },
         {
           "name": "ROLL EKMEK",
           "calories": "128 kal"
         }
       ],
-      "totalCalories": 1162
+      "totalCalories": 1041
     },
-    "2026-11-26": {
+    "2026-12-21": {
+      "dayName": "Pazartesi",
+      "items": [
+        {
+          "name": "YAYLA ÇORBASI",
+          "calories": "98 kal"
+        },
+        {
+          "name": "KURU FASULYE",
+          "calories": "146 kal"
+        },
+        {
+          "name": "MEYHANE PİLAVI",
+          "calories": "237 kal"
+        },
+        {
+          "name": "ÜZÜM HOŞAFI",
+          "calories": "120 kal"
+        },
+        {
+          "name": "ROLL EKMEK",
+          "calories": "128 kal"
+        }
+      ],
+      "totalCalories": 729
+    },
+    "2026-12-22": {
+      "dayName": "Salı",
+      "items": [
+        {
+          "name": "MERCİMEK ÇORBASI",
+          "calories": "136 kal"
+        },
+        {
+          "name": "TAVUK DÖNER",
+          "calories": "414 kal"
+        },
+        {
+          "name": "PİRİNÇ PİLAVI",
+          "calories": "283 kal"
+        },
+        {
+          "name": "SALATA/AYRAN",
+          "calories": "125 kal"
+        },
+        {
+          "name": "ROLL EKMEK",
+          "calories": "128 kal"
+        }
+      ],
+      "totalCalories": 1086
+    },
+    "2026-12-23": {
+      "dayName": "Çarşamba",
+      "items": [
+        {
+          "name": "DOMATES ÇORBASI",
+          "calories": "68 kal"
+        },
+        {
+          "name": "ETLİ YOĞURTLU MANTI",
+          "calories": "306 kal"
+        },
+        {
+          "name": "ZYT. HAVUÇ BROKOLİ KARNABAHAR",
+          "calories": "78 kal"
+        },
+        {
+          "name": "PORTAKAL",
+          "calories": "120 kal"
+        },
+        {
+          "name": "ROLL EKMEK",
+          "calories": "128 kal"
+        }
+      ],
+      "totalCalories": 700
+    },
+    "2026-12-24": {
       "dayName": "Perşembe",
+      "items": [
+        {
+          "name": "TAVUK ÇORBASI",
+          "calories": "85 kal"
+        },
+        {
+          "name": "ORMAN KEBABI",
+          "calories": "215 kal"
+        },
+        {
+          "name": "PİRİNÇ PİLAVI",
+          "calories": "283 kal"
+        },
+        {
+          "name": "HAYDARİ",
+          "calories": "64 kal"
+        },
+        {
+          "name": "ROLL EKMEK",
+          "calories": "128 kal"
+        }
+      ],
+      "totalCalories": 775
+    },
+    "2026-12-25": {
+      "dayName": "Cuma",
+      "items": [
+        {
+          "name": "MANTAR ÇORBACI",
+          "calories": "132 kal"
+        },
+        {
+          "name": "SEBZELİ TAVUK SOTE",
+          "calories": "415 kal"
+        },
+        {
+          "name": "KÖRİ SOSLU MAKARNA",
+          "calories": "283 kal"
+        },
+        {
+          "name": "YOĞ. MOR LAHANA SALATASI",
+          "calories": "250 kal"
+        },
+        {
+          "name": "ROLL EKMEK",
+          "calories": "128 kal"
+        }
+      ],
+      "totalCalories": 1208
+    },
+    "2026-12-28": {
+      "dayName": "Pazartesi",
+      "items": [
+        {
+          "name": "YAYLA ÇORBASI",
+          "calories": "98 kal"
+        },
+        {
+          "name": "ETLİ NOHUT",
+          "calories": "317 kal"
+        },
+        {
+          "name": "BULGUR PİLAVI",
+          "calories": "230 kal"
+        },
+        {
+          "name": "KARIŞIK TURŞU",
+          "calories": "59 kal"
+        },
+        {
+          "name": "ROLL EKMEK",
+          "calories": "128 kal"
+        }
+      ],
+      "totalCalories": 832
+    },
+    "2026-12-29": {
+      "dayName": "Salı",
       "items": [
         {
           "name": "MERCİMEK ÇORBASI",
           "calories": "85 kal"
         },
         {
-          "name": "İZMİR KÖFTE",
-          "calories": "478 kal"
+          "name": "ET DÖNER",
+          "calories": "414 kal"
         },
         {
           "name": "PİRİNÇ PİLAVI",
           "calories": "283 kal"
+        },
+        {
+          "name": "HAYDARİ",
+          "calories": "64 kal"
+        },
+        {
+          "name": "ROLL EKMEK",
+          "calories": "128 kal"
+        }
+      ],
+      "totalCalories": 974
+    },
+    "2026-12-30": {
+      "dayName": "Çarşamba",
+      "items": [
+        {
+          "name": "ANADOLU ÇORBASI",
+          "calories": "150 kal"
+        },
+        {
+          "name": "KARNABAHAR KIZ/MEVSİM TÜRLÜ",
+          "calories": "213/143 kal"
+        },
+        {
+          "name": "PATATESLİ BÖREK",
+          "calories": "380 kal"
         },
         {
           "name": "MUZ",
@@ -494,51 +572,25 @@
           "calories": "128 kal"
         }
       ],
-      "totalCalories": 1094
+      "totalCalories": 991
     },
-    "2026-11-27": {
-      "dayName": "Cuma",
+    "2026-12-31": {
+      "dayName": "Perşembe",
       "items": [
         {
-          "name": "MANTAR ÇORBASI",
-          "calories": "132 kal"
+          "name": "EZOGELİN ÇORBASI",
+          "calories": "136 kal"
         },
         {
-          "name": "SALÇALI KARIŞIK KIZ/NUGGET",
-          "calories": "336/285 kal"
-        },
-        {
-          "name": "PEYNİRLİ BÖREK",
-          "calories": "380 kal"
-        },
-        {
-          "name": "ÇİKOLATALI ISLAK KEK",
-          "calories": "120 kal"
-        },
-        {
-          "name": "ROLL EKMEK",
-          "calories": "128 kal"
-        }
-      ],
-      "totalCalories": 1096
-    },
-    "2026-11-30": {
-      "dayName": "Pazartesi",
-      "items": [
-        {
-          "name": "DOMATES ÇORBASI",
-          "calories": "68 kal"
-        },
-        {
-          "name": "YOĞURTLU ETLİ MANTI",
+          "name": "TAVUK KANAT",
           "calories": "306 kal"
         },
         {
-          "name": "ZYT. HAVUÇ-KARNABAHAR-BROKOLİ",
-          "calories": "78 kal"
+          "name": "SOSLU SPAGETTİ",
+          "calories": "230 kal"
         },
         {
-          "name": "KAYISI HOŞAFI",
+          "name": "TULUMBA",
           "calories": "120 kal"
         },
         {
@@ -546,7 +598,7 @@
           "calories": "128 kal"
         }
       ],
-      "totalCalories": 700
+      "totalCalories": 920
     }
   }
 }
